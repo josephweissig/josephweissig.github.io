@@ -2,6 +2,7 @@
 title: 'Résumé'
 # layout: 'layouts/page.html'
 layout: 'base'
+tags: page
 ---
 ### Chief Technology Officer
 

@@ -1,4 +1,4 @@
-{# Only renders this section if there are links to render #}
+<!-- {# Only renders this section if there are links to render #}
 {% if pagination.href.next or pagination.href.previous %}
 <footer class="[ pagination ] [ dot-shadow panel ] [ bg-dark font-sans weight-bold ]">
   <div class="wrapper">
@@ -16,4 +16,11 @@
     </nav>
   </div>
 </footer>
-{% endif %}
+{% endif %} -->
+{% set previousPost = collections.post | getPreviousCollectionItem(page) %} {%
+set nextPost = collections.post | getNextCollectionItem(page) %} {% if
+previousPost %}Previous:
+<a href="{{ previousPost.url }}">{{ previousPost.data.title }}</a>{% endif %}
+<br />
+{% if nextPost %}Next:
+<a href="{{ nextPost.url }}">{{ nextPost.data.title }}</a>{% endif %}

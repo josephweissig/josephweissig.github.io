@@ -1,4 +1,4 @@
-<header role="banner" class="site-head">
+<!-- <header role="banner" class="site-head">
   <div class="wrapper">
     <div class="site-head__inner">
       <a href="/" class="site-head__brand">
@@ -15,4 +15,19 @@
       </nav>
     </div>
   </div>
+</header> -->
+<header>
+  <a href="/">
+    <h1>Joseph Weissig</h1>
+  </a>
+  <h2>Software developer</h2>
+  <nav>
+    <ul>
+      {% for item in navigation.items %}
+      <li>
+        <a href="{{ item.url }}" {{ helpers.getLinkActiveState(item.url, page.url) | safe }} >{{ item.text }}</a>
+      </li>
+      {% endfor %}
+    </ul>
+  </nav>
 </header>

@@ -8,5 +8,6 @@ permalink: 'blog{% if pagination.pageNumber > 0 %}/page/{{ pagination.pageNumber
 paginationPrevText: "Newer posts"
 paginationNextText: "Older posts"
 paginationAnchor: "#post-list"
+tags: page
 ---
 My personal thoughts. Not endorsed by any previous, current, or future employer.
